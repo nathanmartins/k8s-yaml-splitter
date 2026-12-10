@@ -1,6 +1,6 @@
 module github.com/nathanmartins/k8s-yaml-splitter
 
-go 1.27.0
+go 1.27.5
 
 require (
 	github.com/spf13/cobra v1.10.2
